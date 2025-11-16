@@ -1,0 +1,9 @@
+Done :-
+    1. auth.controller.js
+    2. user.controller.js
+    3. faculty.controller.js
+    4. course.controller.js
+    5. department.controller.js 
+    6. Contacts.controller.js
+    7. calendar.controller.js
+    8. news.controller.js
